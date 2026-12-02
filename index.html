@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>GREEN-API · Консоль методов</title>
+<link rel="stylesheet" href="style.css">
+<header><strong>GREEN<span>-API</span></strong> / Консоль методов</header>
+<main>
+<div class="controls">
+<section><h2>Подключение</h2>
+<label>idInstance<input id="instance" inputmode="numeric" pattern="[0-9]+" required placeholder="Идентификатор инстанса"></label>
+<label>ApiTokenInstance<input id="token" type="password" required autocomplete="off" placeholder="Токен доступа"></label>
+<button data-method="getSettings">getSettings</button>
+<button data-method="getStateInstance">getStateInstance</button></section>
+<section><h2>Сообщение</h2>
+<label>Телефон получателя<input id="phone" type="tel" placeholder="+7 999 123-45-67" required></label>
+<label>Текст сообщения<textarea id="message" required maxlength="20000" rows="2" placeholder="Введите сообщение"></textarea></label>
+<button data-method="sendMessage">sendMessage</button></section>
+<section><h2>Файл по ссылке</h2>
+<label>Телефон получателя<input id="filePhone" type="tel" placeholder="+7 999 123-45-67" required></label>
+<label>URL файла<input id="url" type="url" required placeholder="https://example.com/image.png"></label>
+<button data-method="sendFileByUrl">sendFileByUrl</button></section>
+</div>
+<section class="result"><div class="bar"><h2><label for="output">Ответ</label></h2><span role="status" id="status">Ожидание запроса</span></div>
+<textarea readonly id="output" spellcheck="false" placeholder="Здесь появится ответ GREEN-API"></textarea></section>
+</main><script src="app.js"></script></html>
